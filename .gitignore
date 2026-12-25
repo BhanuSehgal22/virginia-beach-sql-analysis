@@ -1,0 +1,9 @@
+# Generated files
+data/permits.db
+output/
+__pycache__/
+*.pyc
+.venv/
+
+# LibreOffice lock files
+.~lock.*#
